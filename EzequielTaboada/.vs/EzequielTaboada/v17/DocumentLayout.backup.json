@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\OneDrive\\Escritorio\\C# - CFP 2025\\EzequielTaboada\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{900FC506-6A08-405A-818E-8FCA68F99686}|TesteoDeClases\\TesteoDeClases.csproj|c:\\users\\administrator\\onedrive\\escritorio\\c# - cfp 2025\\ezequieltaboada\\testeodeclases\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900FC506-6A08-405A-818E-8FCA68F99686}|TesteoDeClases\\TesteoDeClases.csproj|solutionrelative:testeodeclases\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5CC726D-F530-429F-8430-A01D65DCE364}|MiPrimerClase\\MiPrimerClase.csproj|c:\\users\\administrator\\onedrive\\escritorio\\c# - cfp 2025\\ezequieltaboada\\miprimerclase\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5CC726D-F530-429F-8430-A01D65DCE364}|MiPrimerClase\\MiPrimerClase.csproj|solutionrelative:miprimerclase\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\OneDrive\\Escritorio\\C# - CFP 2025\\EzequielTaboada\\TesteoDeClases\\Program.cs",
+              "RelativeDocumentMoniker": "TesteoDeClases\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\OneDrive\\Escritorio\\C# - CFP 2025\\EzequielTaboada\\TesteoDeClases\\Program.cs",
+              "RelativeToolTip": "TesteoDeClases\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T23:35:23.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\OneDrive\\Escritorio\\C# - CFP 2025\\EzequielTaboada\\MiPrimerClase\\Alumno.cs",
+              "RelativeDocumentMoniker": "MiPrimerClase\\Alumno.cs",
+              "ToolTip": "C:\\Users\\Administrator\\OneDrive\\Escritorio\\C# - CFP 2025\\EzequielTaboada\\MiPrimerClase\\Alumno.cs",
+              "RelativeToolTip": "MiPrimerClase\\Alumno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T23:23:33.272Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

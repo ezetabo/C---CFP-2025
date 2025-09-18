@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "RepasoFunciones/1.0.0": {
+        "runtime": {
+          "RepasoFunciones.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RepasoFunciones/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
